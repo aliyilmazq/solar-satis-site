@@ -1,0 +1,362 @@
+[
+  {
+    "id": "1",
+    "slug": "mono-panel-550w",
+    "name": "Monokristal Güneş Paneli 550W",
+    "description": "Yüksek verimli monokristal güneş paneli, A sınıfı hücreler ile üretilmiştir. 25 yıl performans garantisi sunar. Ev ve ticari kullanım için idealdir. Düşük ışık koşullarında bile yüksek verim sağlar.",
+    "shortDescription": "550W yüksek verimli monokristal panel",
+    "price": 8500,
+    "originalPrice": 9500,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+      "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800"
+    ],
+    "categoryId": "1",
+    "categorySlug": "gunes-panelleri",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Güç": "550W",
+      "Verimlilik": "%21.5",
+      "Hücre Tipi": "Monokristal",
+      "Boyut": "2278 x 1134 x 35mm",
+      "Ağırlık": "28.5 kg",
+      "Garanti": "25 Yıl"
+    }
+  },
+  {
+    "id": "2",
+    "slug": "mono-panel-450w",
+    "name": "Monokristal Güneş Paneli 450W",
+    "description": "Kompakt tasarımlı monokristal panel. Küçük çatılar için ideal seçim. Yüksek verimlilik ve dayanıklı yapı.",
+    "shortDescription": "450W kompakt monokristal panel",
+    "price": 6800,
+    "image": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800"
+    ],
+    "categoryId": "1",
+    "categorySlug": "gunes-panelleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "450W",
+      "Verimlilik": "%20.5",
+      "Hücre Tipi": "Monokristal",
+      "Boyut": "2094 x 1038 x 35mm",
+      "Ağırlık": "24 kg",
+      "Garanti": "25 Yıl"
+    }
+  },
+  {
+    "id": "3",
+    "slug": "poli-panel-340w",
+    "name": "Polikristal Güneş Paneli 340W",
+    "description": "Ekonomik polikristal güneş paneli. Bütçe dostu seçenek, güvenilir performans.",
+    "shortDescription": "340W ekonomik polikristal panel",
+    "price": 4200,
+    "originalPrice": 4800,
+    "image": "https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=800"
+    ],
+    "categoryId": "1",
+    "categorySlug": "gunes-panelleri",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Güç": "340W",
+      "Verimlilik": "%17.5",
+      "Hücre Tipi": "Polikristal",
+      "Boyut": "1956 x 992 x 40mm",
+      "Ağırlık": "22 kg",
+      "Garanti": "20 Yıl"
+    }
+  },
+  {
+    "id": "4",
+    "slug": "bifacial-panel-600w",
+    "name": "Bifacial Güneş Paneli 600W",
+    "description": "Çift taraflı güneş paneli, her iki yüzden de enerji üretir. Premium segment için ideal.",
+    "shortDescription": "600W çift taraflı premium panel",
+    "price": 12500,
+    "image": "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=800"
+    ],
+    "categoryId": "1",
+    "categorySlug": "gunes-panelleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "600W",
+      "Verimlilik": "%22",
+      "Hücre Tipi": "Bifacial Mono",
+      "Boyut": "2384 x 1134 x 35mm",
+      "Ağırlık": "32 kg",
+      "Garanti": "30 Yıl"
+    }
+  },
+  {
+    "id": "5",
+    "slug": "hybrid-inverter-5kw",
+    "name": "Hybrid İnverter 5kW",
+    "description": "Hem on-grid hem off-grid çalışabilen hibrit inverter. Akü bağlantısı destekler, kesintisiz güç sağlar.",
+    "shortDescription": "5kW hibrit inverter sistemi",
+    "price": 28000,
+    "originalPrice": 32000,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"
+    ],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Güç": "5kW",
+      "Tip": "Hybrid",
+      "MPPT": "2 adet",
+      "Verimlilik": "%97.6",
+      "Akü Voltajı": "48V",
+      "Garanti": "10 Yıl"
+    }
+  },
+  {
+    "id": "6",
+    "slug": "ongrid-inverter-10kw",
+    "name": "On-Grid İnverter 10kW",
+    "description": "Yüksek güçlü şebeke bağlantılı inverter. Ticari projeler için ideal.",
+    "shortDescription": "10kW şebeke bağlantılı inverter",
+    "price": 35000,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"
+    ],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "10kW",
+      "Tip": "On-Grid",
+      "MPPT": "2 adet",
+      "Verimlilik": "%98.4",
+      "Garanti": "10 Yıl"
+    }
+  },
+  {
+    "id": "7",
+    "slug": "offgrid-inverter-3kw",
+    "name": "Off-Grid İnverter 3kW",
+    "description": "Şebekeden bağımsız sistemler için tasarlanmış inverter. Yazlık ve çiftlik uygulamaları için ideal.",
+    "shortDescription": "3kW bağımsız sistem inverteri",
+    "price": 18500,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"
+    ],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "3kW",
+      "Tip": "Off-Grid",
+      "Akü Şarjör": "Dahili 60A",
+      "Verimlilik": "%93",
+      "Garanti": "5 Yıl"
+    }
+  },
+  {
+    "id": "8",
+    "slug": "ev-paketi-5kw",
+    "name": "Ev Tipi Solar Paket 5kW",
+    "description": "Evler için komple güneş enerjisi sistemi. 10 adet panel, inverter ve tüm aksesuarlar dahil. Profesyonel montaj desteği.",
+    "shortDescription": "5kW komple ev sistemi",
+    "price": 125000,
+    "originalPrice": 145000,
+    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+      "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"
+    ],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Sistem Gücü": "5kW",
+      "Panel Sayısı": "10 adet 550W",
+      "İnverter": "5kW Hybrid",
+      "Yıllık Üretim": "~7500 kWh",
+      "Garanti": "25 Yıl Panel, 10 Yıl İnverter"
+    }
+  },
+  {
+    "id": "9",
+    "slug": "villa-paketi-10kw",
+    "name": "Villa Tipi Solar Paket 10kW",
+    "description": "Büyük evler ve villalar için tasarlanmış premium sistem. Yüksek enerji tüketimi olan haneler için ideal.",
+    "shortDescription": "10kW premium villa sistemi",
+    "price": 235000,
+    "image": "https://images.unsplash.com/photo-1545208942-e1c9c916524b?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1545208942-e1c9c916524b?w=800"
+    ],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Sistem Gücü": "10kW",
+      "Panel Sayısı": "18 adet 550W",
+      "İnverter": "10kW On-Grid",
+      "Yıllık Üretim": "~15000 kWh",
+      "Garanti": "25 Yıl Panel, 10 Yıl İnverter"
+    }
+  },
+  {
+    "id": "10",
+    "slug": "yazlik-paketi-3kw",
+    "name": "Yazlık Solar Paket 3kW Off-Grid",
+    "description": "Şebekeden bağımsız yazlık ve bağ evleri için ideal sistem. Akü grubu dahil.",
+    "shortDescription": "3kW bağımsız yazlık sistemi",
+    "price": 95000,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"
+    ],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Sistem Gücü": "3kW",
+      "Panel Sayısı": "6 adet 550W",
+      "İnverter": "3kW Off-Grid",
+      "Akü": "4x 200Ah Jel",
+      "Garanti": "25 Yıl Panel, 5 Yıl İnverter"
+    }
+  },
+  {
+    "id": "11",
+    "slug": "jel-aku-200ah",
+    "name": "Jel Akü 12V 200Ah",
+    "description": "Derin deşarj döngülerine dayanıklı jel akü. Solar sistemler için optimize edilmiş.",
+    "shortDescription": "200Ah derin döngü jel akü",
+    "price": 8500,
+    "originalPrice": 9200,
+    "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800"
+    ],
+    "categoryId": "4",
+    "categorySlug": "akuler",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Kapasite": "200Ah",
+      "Voltaj": "12V",
+      "Tip": "Jel",
+      "Döngü Ömrü": "1500 döngü",
+      "Ağırlık": "58 kg",
+      "Garanti": "3 Yıl"
+    }
+  },
+  {
+    "id": "12",
+    "slug": "lityum-aku-5kwh",
+    "name": "Lityum Akü 48V 100Ah (5kWh)",
+    "description": "Yüksek performanslı lityum demir fosfat akü. Uzun ömür, hafif ve kompakt tasarım.",
+    "shortDescription": "5kWh LiFePO4 akü sistemi",
+    "price": 42000,
+    "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800"
+    ],
+    "categoryId": "4",
+    "categorySlug": "akuler",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Kapasite": "100Ah / 5kWh",
+      "Voltaj": "48V",
+      "Tip": "LiFePO4",
+      "Döngü Ömrü": "6000 döngü",
+      "Ağırlık": "52 kg",
+      "Garanti": "10 Yıl"
+    }
+  },
+  {
+    "id": "13",
+    "slug": "lityum-aku-10kwh",
+    "name": "Lityum Akü 48V 200Ah (10kWh)",
+    "description": "Büyük sistemler için yüksek kapasiteli lityum akü. Modüler tasarım ile genişletilebilir.",
+    "shortDescription": "10kWh modüler lityum akü",
+    "price": 78000,
+    "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800"
+    ],
+    "categoryId": "4",
+    "categorySlug": "akuler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Kapasite": "200Ah / 10kWh",
+      "Voltaj": "48V",
+      "Tip": "LiFePO4",
+      "Döngü Ömrü": "6000 döngü",
+      "Ağırlık": "98 kg",
+      "Garanti": "10 Yıl"
+    }
+  },
+  {
+    "id": "14",
+    "slug": "solar-kablo-seti",
+    "name": "Solar Kablo Seti 6mm² (50m)",
+    "description": "UV dayanımlı, çift izolasyonlu solar kablo. Kırmızı ve siyah 25'er metre.",
+    "shortDescription": "50m profesyonel solar kablo",
+    "price": 2800,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"
+    ],
+    "categoryId": "5",
+    "categorySlug": "aksesuarlar",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Kesit": "6mm²",
+      "Uzunluk": "50m (25m + 25m)",
+      "İzolasyon": "Çift XLPE",
+      "UV Dayanım": "Var",
+      "Sıcaklık Aralığı": "-40°C ~ +90°C"
+    }
+  },
+  {
+    "id": "15",
+    "slug": "mc4-konnektor-set",
+    "name": "MC4 Konnektör Seti (20 Çift)",
+    "description": "IP67 koruma sınıfı, su geçirmez MC4 konnektörler. Profesyonel montaj için.",
+    "shortDescription": "20 çift MC4 konnektör",
+    "price": 850,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"
+    ],
+    "categoryId": "5",
+    "categorySlug": "aksesuarlar",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Adet": "20 Çift (40 adet)",
+      "Koruma": "IP67",
+      "Akım": "30A",
+      "Gerilim": "1000V DC",
+      "Malzeme": "PPO + Bakır"
+    }
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "slug": "gunes-panelleri",
+    "name": "Güneş Panelleri",
+    "description": "Yüksek verimli mono ve polikristal güneş panelleri",
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "productCount": 4
+  },
+  {
+    "id": "2",
+    "slug": "inverterler",
+    "name": "İnverterler",
+    "description": "On-grid ve off-grid inverter çözümleri",
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "productCount": 3
+  },
+  {
+    "id": "3",
+    "slug": "solar-paketler",
+    "name": "Solar Paketler",
+    "description": "Kullanıma hazır komple sistem paketleri",
+    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+    "productCount": 3
+  },
+  {
+    "id": "4",
+    "slug": "akuler",
+    "name": "Aküler",
+    "description": "Jel ve lityum enerji depolama çözümleri",
+    "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800",
+    "productCount": 3
+  },
+  {
+    "id": "5",
+    "slug": "aksesuarlar",
+    "name": "Aksesuarlar",
+    "description": "Kablo, konnektör ve montaj malzemeleri",
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "productCount": 2
+  }
+]
