@@ -5,15 +5,15 @@
     "name": "Güneş Panelleri",
     "description": "Yüksek verimli mono ve polikristal güneş panelleri",
     "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
-    "productCount": 4
+    "productCount": 5
   },
   {
     "id": "2",
     "slug": "inverterler",
     "name": "İnverterler",
-    "description": "On-grid ve off-grid inverter çözümleri",
+    "description": "Tam sinüs, akıllı ve modifiye sinüs inverter çözümleri",
     "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
-    "productCount": 3
+    "productCount": 16
   },
   {
     "id": "3",
@@ -21,22 +21,54 @@
     "name": "Solar Paketler",
     "description": "Kullanıma hazır komple sistem paketleri",
     "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
-    "productCount": 3
+    "productCount": 10
   },
   {
     "id": "4",
     "slug": "akuler",
-    "name": "Aküler",
-    "description": "Jel ve lityum enerji depolama çözümleri",
+    "name": "Solar Aküler",
+    "description": "Jel akü ve enerji depolama çözümleri",
     "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800",
     "productCount": 3
   },
   {
     "id": "5",
     "slug": "aksesuarlar",
-    "name": "Aksesuarlar",
-    "description": "Kablo, konnektör ve montaj malzemeleri",
+    "name": "Kablo ve Konnektörler",
+    "description": "Solar kablo ve MC4 konnektör çeşitleri",
     "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
-    "productCount": 2
+    "productCount": 8
+  },
+  {
+    "id": "6",
+    "slug": "tarimsal-sulama",
+    "name": "Tarımsal Sulama",
+    "description": "Solar enerji ile çalışan sulama paketleri",
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800",
+    "productCount": 10
+  },
+  {
+    "id": "7",
+    "slug": "sarj-kontrol",
+    "name": "Şarj Kontrol Cihazları",
+    "description": "PWM ve MPPT şarj kontrol cihazları",
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "productCount": 6
+  },
+  {
+    "id": "8",
+    "slug": "ruzgar-turbinleri",
+    "name": "Rüzgar Türbinleri",
+    "description": "Rüzgar enerjisi türbinleri ve aksesuarları",
+    "image": "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800",
+    "productCount": 5
+  },
+  {
+    "id": "9",
+    "slug": "montaj-sistemleri",
+    "name": "Montaj Sistemleri",
+    "description": "Panel montaj profilleri ve aksesuarları",
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "productCount": 8
   }
 ]

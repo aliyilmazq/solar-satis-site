@@ -1,257 +1,928 @@
 [
   {
     "id": "1",
-    "slug": "mono-panel-550w",
-    "name": "Monokristal Güneş Paneli 550W",
-    "description": "Yüksek verimli monokristal güneş paneli, A sınıfı hücreler ile üretilmiştir. 25 yıl performans garantisi sunar. Ev ve ticari kullanım için idealdir. Düşük ışık koşullarında bile yüksek verim sağlar.",
-    "shortDescription": "550W yüksek verimli monokristal panel",
-    "price": 8500,
-    "originalPrice": 9500,
-    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
-      "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800"
-    ],
-    "categoryId": "1",
-    "categorySlug": "gunes-panelleri",
+    "slug": "solar-paket-200w",
+    "name": "Solar Paket 200W - TV, Uydu, Lamba ve Şarj",
+    "description": "200W güneş paneli ile TV, uydu alıcısı, lamba ve telefon şarjı gibi temel ihtiyaçlarınızı karşılayan ekonomik solar paket.",
+    "shortDescription": "TV, Uydu, Lamba ve Şarj için ideal",
+    "price": 16500,
+    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+    "images": ["https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800"],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
     "featured": true,
     "inStock": true,
     "specs": {
-      "Güç": "550W",
-      "Verimlilik": "%21.5",
-      "Hücre Tipi": "Monokristal",
-      "Boyut": "2278 x 1134 x 35mm",
-      "Ağırlık": "28.5 kg",
-      "Garanti": "25 Yıl"
+      "Sistem Gücü": "200W",
+      "Kullanım Alanı": "TV, Uydu, Lamba, Şarj"
     }
   },
   {
     "id": "2",
-    "slug": "mono-panel-450w",
-    "name": "Monokristal Güneş Paneli 450W",
-    "description": "Kompakt tasarımlı monokristal panel. Küçük çatılar için ideal seçim. Yüksek verimlilik ve dayanıklı yapı.",
-    "shortDescription": "450W kompakt monokristal panel",
-    "price": 6800,
-    "image": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800"
-    ],
-    "categoryId": "1",
-    "categorySlug": "gunes-panelleri",
+    "slug": "solar-paket-400w",
+    "name": "Solar Paket 400W - Lamba, TV, Uydu, Mini Buzdolabı ve Şarj",
+    "description": "400W güneş paneli sistemi ile lamba, TV, uydu, mini buzdolabı ve telefon şarjı ihtiyaçlarınızı karşılar.",
+    "shortDescription": "Mini buzdolabı dahil komple sistem",
+    "price": 29500,
+    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+    "images": ["https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800"],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
     "featured": false,
     "inStock": true,
     "specs": {
-      "Güç": "450W",
-      "Verimlilik": "%20.5",
-      "Hücre Tipi": "Monokristal",
-      "Boyut": "2094 x 1038 x 35mm",
-      "Ağırlık": "24 kg",
-      "Garanti": "25 Yıl"
+      "Sistem Gücü": "400W",
+      "Kullanım Alanı": "Lamba, TV, Uydu, Mini Buzdolabı, Şarj"
     }
   },
   {
     "id": "3",
-    "slug": "poli-panel-340w",
-    "name": "Polikristal Güneş Paneli 340W",
-    "description": "Ekonomik polikristal güneş paneli. Bütçe dostu seçenek, güvenilir performans.",
-    "shortDescription": "340W ekonomik polikristal panel",
-    "price": 4200,
-    "originalPrice": 4800,
-    "image": "https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=800"
-    ],
-    "categoryId": "1",
-    "categorySlug": "gunes-panelleri",
-    "featured": true,
+    "slug": "solar-paket-800w",
+    "name": "Solar Paket 800W - Lamba, TV, Uydu, Orta Boy Buzdolabı ve Şarj",
+    "description": "800W güneş paneli sistemi ile orta boy buzdolabı dahil tüm temel ev ihtiyaçlarınızı karşılar.",
+    "shortDescription": "Orta boy buzdolabı dahil sistem",
+    "price": 46000,
+    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+    "images": ["https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800"],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
+    "featured": false,
     "inStock": true,
     "specs": {
-      "Güç": "340W",
-      "Verimlilik": "%17.5",
-      "Hücre Tipi": "Polikristal",
-      "Boyut": "1956 x 992 x 40mm",
-      "Ağırlık": "22 kg",
-      "Garanti": "20 Yıl"
+      "Sistem Gücü": "800W",
+      "Kullanım Alanı": "Lamba, TV, Uydu, Orta Boy Buzdolabı, Şarj"
     }
   },
   {
     "id": "4",
-    "slug": "bifacial-panel-600w",
-    "name": "Bifacial Güneş Paneli 600W",
-    "description": "Çift taraflı güneş paneli, her iki yüzden de enerji üretir. Premium segment için ideal.",
-    "shortDescription": "600W çift taraflı premium panel",
-    "price": 12500,
-    "image": "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=800"
-    ],
+    "slug": "solar-paket-1200w",
+    "name": "Solar Paket 1,2 kW - Lamba, TV, Uydu, Orta Boy Buzdolabı, Ev Aletleri ve Şarj",
+    "description": "1.2kW güneş paneli sistemi ile ev aletleri dahil geniş kullanım alanı sunar.",
+    "shortDescription": "Ev aletleri dahil komple sistem",
+    "price": 61000,
+    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+    "images": ["https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800"],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Sistem Gücü": "1.2kW",
+      "Kullanım Alanı": "Lamba, TV, Uydu, Orta Boy Buzdolabı, Ev Aletleri, Şarj"
+    }
+  },
+  {
+    "id": "5",
+    "slug": "solar-paket-1600w",
+    "name": "Solar Paket 1,6 kW - Lamba, TV, Uydu, Orta Boy Buzdolabı, Ev Aletleri, Su Pompası ve Şarj",
+    "description": "1.6kW güneş paneli sistemi ile su pompası dahil çiftlik ve yazlık evler için ideal.",
+    "shortDescription": "Su pompası dahil sistem",
+    "price": 68000,
+    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+    "images": ["https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800"],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Sistem Gücü": "1.6kW",
+      "Kullanım Alanı": "Lamba, TV, Uydu, Orta Boy Buzdolabı, Ev Aletleri, Su Pompası, Şarj"
+    }
+  },
+  {
+    "id": "6",
+    "slug": "solar-paket-2000w",
+    "name": "Solar Paket 2 kW - Lamba, TV, Uydu, Orta Boy Buzdolabı, Ev Aletleri, Su Pompası, Çamaşır Makinesi ve Şarj",
+    "description": "2kW güneş paneli sistemi ile çamaşır makinesi dahil tam ev konforu sağlar.",
+    "shortDescription": "Çamaşır makinesi dahil sistem",
+    "price": 92500,
+    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+    "images": ["https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800"],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Sistem Gücü": "2kW",
+      "Kullanım Alanı": "Lamba, TV, Uydu, Orta Boy Buzdolabı, Ev Aletleri, Su Pompası, Çamaşır Makinesi, Şarj"
+    }
+  },
+  {
+    "id": "7",
+    "slug": "solar-paket-2400w",
+    "name": "Solar Paket 2,4 kW - Lamba, TV, Uydu, Normal Boy Buzdolabı, Ev Aletleri, Su Pompası, Çamaşır Makinesi ve Şarj",
+    "description": "2.4kW güneş paneli sistemi ile normal boy buzdolabı dahil geniş aile için ideal.",
+    "shortDescription": "Normal boy buzdolabı dahil sistem",
+    "price": 120000,
+    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+    "images": ["https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800"],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Sistem Gücü": "2.4kW",
+      "Kullanım Alanı": "Lamba, TV, Uydu, Normal Boy Buzdolabı, Ev Aletleri, Su Pompası, Çamaşır Makinesi, Şarj"
+    }
+  },
+  {
+    "id": "8",
+    "slug": "solar-paket-3200w",
+    "name": "Solar Paket 3,2 kW - Ekonomik Bir Kullanım İle Bütün Evin İhtiyacını Karşılar",
+    "description": "3.2kW güneş paneli sistemi ile ekonomik kullanımda bütün evin enerji ihtiyacını karşılar.",
+    "shortDescription": "Ekonomik kullanım için komple ev sistemi",
+    "price": 166000,
+    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+    "images": ["https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800"],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Sistem Gücü": "3.2kW",
+      "Kullanım Alanı": "Bütün Ev İhtiyacı (Ekonomik Kullanım)"
+    }
+  },
+  {
+    "id": "9",
+    "slug": "solar-paket-4000w",
+    "name": "Solar Paket 4 kW - Ortalama Bir Kullanım İle Bütün Evin İhtiyacını Karşılar",
+    "description": "4kW güneş paneli sistemi ile ortalama kullanımda bütün evin enerji ihtiyacını karşılar.",
+    "shortDescription": "Ortalama kullanım için komple ev sistemi",
+    "price": 196000,
+    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+    "images": ["https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800"],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Sistem Gücü": "4kW",
+      "Kullanım Alanı": "Bütün Ev İhtiyacı (Ortalama Kullanım)"
+    }
+  },
+  {
+    "id": "10",
+    "slug": "solar-paket-5600w",
+    "name": "Solar Paket 5,6 kW - Komforlu Bir Kullanım İle Bütün Evin İhtiyacını Karşılar",
+    "description": "5.6kW güneş paneli sistemi ile konforlu kullanımda bütün evin enerji ihtiyacını karşılar.",
+    "shortDescription": "Konforlu kullanım için komple ev sistemi",
+    "price": 250000,
+    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
+    "images": ["https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800"],
+    "categoryId": "3",
+    "categorySlug": "solar-paketler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Sistem Gücü": "5.6kW",
+      "Kullanım Alanı": "Bütün Ev İhtiyacı (Konforlu Kullanım)"
+    }
+  },
+  {
+    "id": "11",
+    "slug": "sulama-paketi-4hp",
+    "name": "Sulama Paketi - Pompa Gücü: 4 hp/3 kW",
+    "description": "4 HP / 3 kW pompa gücüne sahip solar tarımsal sulama paketi. Küçük ve orta ölçekli tarım arazileri için ideal.",
+    "shortDescription": "4 HP solar sulama sistemi",
+    "price": 85000,
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800",
+    "images": ["https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800"],
+    "categoryId": "6",
+    "categorySlug": "tarimsal-sulama",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Pompa Gücü": "4 HP / 3 kW"
+    }
+  },
+  {
+    "id": "12",
+    "slug": "sulama-paketi-55hp",
+    "name": "Sulama Paketi - Pompa Gücü: 5,5 hp/4 kW",
+    "description": "5.5 HP / 4 kW pompa gücüne sahip solar tarımsal sulama paketi.",
+    "shortDescription": "5.5 HP solar sulama sistemi",
+    "price": 115000,
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800",
+    "images": ["https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800"],
+    "categoryId": "6",
+    "categorySlug": "tarimsal-sulama",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Pompa Gücü": "5.5 HP / 4 kW"
+    }
+  },
+  {
+    "id": "13",
+    "slug": "sulama-paketi-75hp",
+    "name": "Sulama Paketi - Pompa Gücü: 7,5 hp/5,5 kW",
+    "description": "7.5 HP / 5.5 kW pompa gücüne sahip solar tarımsal sulama paketi.",
+    "shortDescription": "7.5 HP solar sulama sistemi",
+    "price": 165000,
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800",
+    "images": ["https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800"],
+    "categoryId": "6",
+    "categorySlug": "tarimsal-sulama",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Pompa Gücü": "7.5 HP / 5.5 kW"
+    }
+  },
+  {
+    "id": "14",
+    "slug": "sulama-paketi-10hp",
+    "name": "Sulama Paketi - Pompa Gücü: 10 hp/7,5 kW",
+    "description": "10 HP / 7.5 kW pompa gücüne sahip solar tarımsal sulama paketi.",
+    "shortDescription": "10 HP solar sulama sistemi",
+    "price": 184000,
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800",
+    "images": ["https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800"],
+    "categoryId": "6",
+    "categorySlug": "tarimsal-sulama",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Pompa Gücü": "10 HP / 7.5 kW"
+    }
+  },
+  {
+    "id": "15",
+    "slug": "sulama-paketi-15hp",
+    "name": "Sulama Paketi - Pompa Gücü: 15 hp/11 kW",
+    "description": "15 HP / 11 kW pompa gücüne sahip solar tarımsal sulama paketi.",
+    "shortDescription": "15 HP solar sulama sistemi",
+    "price": 249000,
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800",
+    "images": ["https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800"],
+    "categoryId": "6",
+    "categorySlug": "tarimsal-sulama",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Pompa Gücü": "15 HP / 11 kW"
+    }
+  },
+  {
+    "id": "16",
+    "slug": "sulama-paketi-20hp",
+    "name": "Sulama Paketi - Pompa Gücü: 20 hp/15 kW",
+    "description": "20 HP / 15 kW pompa gücüne sahip solar tarımsal sulama paketi.",
+    "shortDescription": "20 HP solar sulama sistemi",
+    "price": 335000,
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800",
+    "images": ["https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800"],
+    "categoryId": "6",
+    "categorySlug": "tarimsal-sulama",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Pompa Gücü": "20 HP / 15 kW"
+    }
+  },
+  {
+    "id": "17",
+    "slug": "sulama-paketi-25hp",
+    "name": "Sulama Paketi - Pompa Gücü: 25 hp/18,5 kW",
+    "description": "25 HP / 18.5 kW pompa gücüne sahip solar tarımsal sulama paketi.",
+    "shortDescription": "25 HP solar sulama sistemi",
+    "price": 385000,
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800",
+    "images": ["https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800"],
+    "categoryId": "6",
+    "categorySlug": "tarimsal-sulama",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Pompa Gücü": "25 HP / 18.5 kW"
+    }
+  },
+  {
+    "id": "18",
+    "slug": "sulama-paketi-30hp",
+    "name": "Sulama Paketi - Pompa Gücü: 30 hp/22 kW",
+    "description": "30 HP / 22 kW pompa gücüne sahip solar tarımsal sulama paketi.",
+    "shortDescription": "30 HP solar sulama sistemi",
+    "price": 435000,
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800",
+    "images": ["https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800"],
+    "categoryId": "6",
+    "categorySlug": "tarimsal-sulama",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Pompa Gücü": "30 HP / 22 kW"
+    }
+  },
+  {
+    "id": "19",
+    "slug": "sulama-paketi-40hp",
+    "name": "Sulama Paketi - Pompa Gücü: 40 hp/30 kW",
+    "description": "40 HP / 30 kW pompa gücüne sahip solar tarımsal sulama paketi. Büyük tarım arazileri için ideal.",
+    "shortDescription": "40 HP solar sulama sistemi",
+    "price": 675000,
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800",
+    "images": ["https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800"],
+    "categoryId": "6",
+    "categorySlug": "tarimsal-sulama",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Pompa Gücü": "40 HP / 30 kW"
+    }
+  },
+  {
+    "id": "20",
+    "slug": "sulama-paketi-50hp",
+    "name": "Sulama Paketi - Pompa Gücü: 50 hp/37 kW",
+    "description": "50 HP / 37 kW pompa gücüne sahip solar tarımsal sulama paketi. En büyük tarım projeleri için.",
+    "shortDescription": "50 HP solar sulama sistemi",
+    "price": 830000,
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800",
+    "images": ["https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800"],
+    "categoryId": "6",
+    "categorySlug": "tarimsal-sulama",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Pompa Gücü": "50 HP / 37 kW"
+    }
+  },
+  {
+    "id": "21",
+    "slug": "gunes-paneli-100wp-lexron",
+    "name": "Güneş Paneli Monokristal 100Wp Lexron Marka",
+    "description": "100Wp gücünde Lexron marka monokristal güneş paneli. Küçük sistemler ve karavan uygulamaları için ideal.",
+    "shortDescription": "100Wp Lexron monokristal panel",
+    "price": 2250,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
     "categoryId": "1",
     "categorySlug": "gunes-panelleri",
     "featured": false,
     "inStock": true,
     "specs": {
-      "Güç": "600W",
-      "Verimlilik": "%22",
-      "Hücre Tipi": "Bifacial Mono",
-      "Boyut": "2384 x 1134 x 35mm",
-      "Ağırlık": "32 kg",
-      "Garanti": "30 Yıl"
+      "Güç": "100Wp",
+      "Tip": "Monokristal",
+      "Marka": "Lexron"
     }
   },
   {
-    "id": "5",
-    "slug": "hybrid-inverter-5kw",
-    "name": "Hybrid İnverter 5kW",
-    "description": "Hem on-grid hem off-grid çalışabilen hibrit inverter. Akü bağlantısı destekler, kesintisiz güç sağlar.",
-    "shortDescription": "5kW hibrit inverter sistemi",
-    "price": 28000,
-    "originalPrice": 32000,
-    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"
-    ],
-    "categoryId": "2",
-    "categorySlug": "inverterler",
-    "featured": true,
-    "inStock": true,
-    "specs": {
-      "Güç": "5kW",
-      "Tip": "Hybrid",
-      "MPPT": "2 adet",
-      "Verimlilik": "%97.6",
-      "Akü Voltajı": "48V",
-      "Garanti": "10 Yıl"
-    }
-  },
-  {
-    "id": "6",
-    "slug": "ongrid-inverter-10kw",
-    "name": "On-Grid İnverter 10kW",
-    "description": "Yüksek güçlü şebeke bağlantılı inverter. Ticari projeler için ideal.",
-    "shortDescription": "10kW şebeke bağlantılı inverter",
-    "price": 35000,
-    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"
-    ],
-    "categoryId": "2",
-    "categorySlug": "inverterler",
-    "featured": false,
-    "inStock": true,
-    "specs": {
-      "Güç": "10kW",
-      "Tip": "On-Grid",
-      "MPPT": "2 adet",
-      "Verimlilik": "%98.4",
-      "Garanti": "10 Yıl"
-    }
-  },
-  {
-    "id": "7",
-    "slug": "offgrid-inverter-3kw",
-    "name": "Off-Grid İnverter 3kW",
-    "description": "Şebekeden bağımsız sistemler için tasarlanmış inverter. Yazlık ve çiftlik uygulamaları için ideal.",
-    "shortDescription": "3kW bağımsız sistem inverteri",
-    "price": 18500,
-    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"
-    ],
-    "categoryId": "2",
-    "categorySlug": "inverterler",
-    "featured": false,
-    "inStock": true,
-    "specs": {
-      "Güç": "3kW",
-      "Tip": "Off-Grid",
-      "Akü Şarjör": "Dahili 60A",
-      "Verimlilik": "%93",
-      "Garanti": "5 Yıl"
-    }
-  },
-  {
-    "id": "8",
-    "slug": "ev-paketi-5kw",
-    "name": "Ev Tipi Solar Paket 5kW",
-    "description": "Evler için komple güneş enerjisi sistemi. 10 adet panel, inverter ve tüm aksesuarlar dahil. Profesyonel montaj desteği.",
-    "shortDescription": "5kW komple ev sistemi",
-    "price": 125000,
-    "originalPrice": 145000,
-    "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=800",
-      "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"
-    ],
-    "categoryId": "3",
-    "categorySlug": "solar-paketler",
-    "featured": true,
-    "inStock": true,
-    "specs": {
-      "Sistem Gücü": "5kW",
-      "Panel Sayısı": "10 adet 550W",
-      "İnverter": "5kW Hybrid",
-      "Yıllık Üretim": "~7500 kWh",
-      "Garanti": "25 Yıl Panel, 10 Yıl İnverter"
-    }
-  },
-  {
-    "id": "9",
-    "slug": "villa-paketi-10kw",
-    "name": "Villa Tipi Solar Paket 10kW",
-    "description": "Büyük evler ve villalar için tasarlanmış premium sistem. Yüksek enerji tüketimi olan haneler için ideal.",
-    "shortDescription": "10kW premium villa sistemi",
-    "price": 235000,
-    "image": "https://images.unsplash.com/photo-1545208942-e1c9c916524b?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1545208942-e1c9c916524b?w=800"
-    ],
-    "categoryId": "3",
-    "categorySlug": "solar-paketler",
-    "featured": false,
-    "inStock": true,
-    "specs": {
-      "Sistem Gücü": "10kW",
-      "Panel Sayısı": "18 adet 550W",
-      "İnverter": "10kW On-Grid",
-      "Yıllık Üretim": "~15000 kWh",
-      "Garanti": "25 Yıl Panel, 10 Yıl İnverter"
-    }
-  },
-  {
-    "id": "10",
-    "slug": "yazlik-paketi-3kw",
-    "name": "Yazlık Solar Paket 3kW Off-Grid",
-    "description": "Şebekeden bağımsız yazlık ve bağ evleri için ideal sistem. Akü grubu dahil.",
-    "shortDescription": "3kW bağımsız yazlık sistemi",
-    "price": 95000,
+    "id": "22",
+    "slug": "gunes-paneli-170wp-lexron",
+    "name": "Güneş Paneli Polikristal 170Wp Lexron Marka",
+    "description": "170Wp gücünde Lexron marka polikristal güneş paneli.",
+    "shortDescription": "170Wp Lexron polikristal panel",
+    "price": 2500,
     "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"
-    ],
-    "categoryId": "3",
-    "categorySlug": "solar-paketler",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
+    "categoryId": "1",
+    "categorySlug": "gunes-panelleri",
     "featured": false,
     "inStock": true,
     "specs": {
-      "Sistem Gücü": "3kW",
-      "Panel Sayısı": "6 adet 550W",
-      "İnverter": "3kW Off-Grid",
-      "Akü": "4x 200Ah Jel",
-      "Garanti": "25 Yıl Panel, 5 Yıl İnverter"
+      "Güç": "170Wp",
+      "Tip": "Polikristal",
+      "Marka": "Lexron"
     }
   },
   {
-    "id": "11",
-    "slug": "jel-aku-200ah",
-    "name": "Jel Akü 12V 200Ah",
-    "description": "Derin deşarj döngülerine dayanıklı jel akü. Solar sistemler için optimize edilmiş.",
-    "shortDescription": "200Ah derin döngü jel akü",
+    "id": "23",
+    "slug": "gunes-paneli-340wp-lexron",
+    "name": "Güneş Paneli Perc Monokristal 340Wp Lexron Marka",
+    "description": "340Wp gücünde Lexron marka PERC monokristal güneş paneli. Yüksek verimli hücreler.",
+    "shortDescription": "340Wp Lexron PERC monokristal panel",
+    "price": 4750,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
+    "categoryId": "1",
+    "categorySlug": "gunes-panelleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "340Wp",
+      "Tip": "PERC Monokristal",
+      "Marka": "Lexron"
+    }
+  },
+  {
+    "id": "24",
+    "slug": "gunes-paneli-410wp-lexron",
+    "name": "Güneş Paneli Perc Monokristal 410Wp Lexron Marka",
+    "description": "410Wp gücünde Lexron marka PERC monokristal güneş paneli. Ev ve ticari sistemler için ideal.",
+    "shortDescription": "410Wp Lexron PERC monokristal panel",
+    "price": 5500,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
+    "categoryId": "1",
+    "categorySlug": "gunes-panelleri",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Güç": "410Wp",
+      "Tip": "PERC Monokristal",
+      "Marka": "Lexron"
+    }
+  },
+  {
+    "id": "25",
+    "slug": "gunes-paneli-465wp-lexron",
+    "name": "Güneş Paneli Half/Cut Monokristal 465Wp Lexron Marka",
+    "description": "465Wp gücünde Lexron marka Half-Cut monokristal güneş paneli. En yüksek verimlilik ve güç.",
+    "shortDescription": "465Wp Lexron Half-Cut panel",
+    "price": 6400,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
+    "categoryId": "1",
+    "categorySlug": "gunes-panelleri",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Güç": "465Wp",
+      "Tip": "Half-Cut Monokristal",
+      "Marka": "Lexron"
+    }
+  },
+  {
+    "id": "26",
+    "slug": "tamsinus-inverter-600w-12v",
+    "name": "Tam Sinüs İnverter 600W 12V",
+    "description": "600W 12V tam sinüs dalga inverter. Hassas elektronik cihazlar için uygun, temiz enerji çıkışı.",
+    "shortDescription": "600W 12V tam sinüs inverter",
+    "price": 3000,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "600W",
+      "Voltaj": "12V",
+      "Tip": "Tam Sinüs"
+    }
+  },
+  {
+    "id": "27",
+    "slug": "tamsinus-inverter-1000w-12v",
+    "name": "Tam Sinüs İnverter 1000W 12V",
+    "description": "1000W 12V tam sinüs dalga inverter. Orta güç ihtiyaçları için ideal.",
+    "shortDescription": "1000W 12V tam sinüs inverter",
+    "price": 4750,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "1000W",
+      "Voltaj": "12V",
+      "Tip": "Tam Sinüs"
+    }
+  },
+  {
+    "id": "28",
+    "slug": "tamsinus-inverter-1500w-12v",
+    "name": "Tam Sinüs İnverter 1500W 12V",
+    "description": "1500W 12V tam sinüs dalga inverter. Ev tipi kullanımlar için uygun.",
+    "shortDescription": "1500W 12V tam sinüs inverter",
+    "price": 6250,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "1500W",
+      "Voltaj": "12V",
+      "Tip": "Tam Sinüs"
+    }
+  },
+  {
+    "id": "29",
+    "slug": "tamsinus-inverter-1500w-24v",
+    "name": "Tam Sinüs İnverter 1500W 24V",
+    "description": "1500W 24V tam sinüs dalga inverter. 24V akü sistemleri için uygun.",
+    "shortDescription": "1500W 24V tam sinüs inverter",
+    "price": 6250,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "1500W",
+      "Voltaj": "24V",
+      "Tip": "Tam Sinüs"
+    }
+  },
+  {
+    "id": "30",
+    "slug": "akilli-inverter-1k-pwm",
+    "name": "Tam Sinüs Akıllı İnverter 1K 1000W 12V PWM",
+    "description": "1000W 12V PWM şarj kontrollü akıllı inverter. Dahili şarj ünitesi ile komple çözüm.",
+    "shortDescription": "1000W 12V PWM akıllı inverter",
+    "price": 6750,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "1000W",
+      "Voltaj": "12V",
+      "Tip": "Akıllı İnverter",
+      "Şarj": "PWM"
+    }
+  },
+  {
+    "id": "31",
+    "slug": "akilli-inverter-3k-pwm",
+    "name": "Tam Sinüs Akıllı İnverter 3K - 3000W 24V PWM",
+    "description": "3000W 24V PWM şarj kontrollü akıllı inverter. Orta ölçekli sistemler için ideal.",
+    "shortDescription": "3000W 24V PWM akıllı inverter",
     "price": 8500,
-    "originalPrice": 9200,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "3000W",
+      "Voltaj": "24V",
+      "Tip": "Akıllı İnverter",
+      "Şarj": "PWM"
+    }
+  },
+  {
+    "id": "32",
+    "slug": "akilli-inverter-3k-mppt",
+    "name": "Tam Sinüs Akıllı İnverter NEW 3K MPPT - 3000W 24V",
+    "description": "3000W 24V MPPT şarj kontrollü akıllı inverter. Yüksek verimli MPPT teknolojisi.",
+    "shortDescription": "3000W 24V MPPT akıllı inverter",
+    "price": 11000,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Güç": "3000W",
+      "Voltaj": "24V",
+      "Tip": "Akıllı İnverter",
+      "Şarj": "MPPT"
+    }
+  },
+  {
+    "id": "33",
+    "slug": "akilli-inverter-5k-pwm",
+    "name": "Tam Sinüs Akıllı İnverter 5K 5000W 48V PWM",
+    "description": "5000W 48V PWM şarj kontrollü akıllı inverter. Büyük sistemler için güçlü çözüm.",
+    "shortDescription": "5000W 48V PWM akıllı inverter",
+    "price": 14500,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "5000W",
+      "Voltaj": "48V",
+      "Tip": "Akıllı İnverter",
+      "Şarj": "PWM"
+    }
+  },
+  {
+    "id": "34",
+    "slug": "akilli-inverter-5k-mppt-paralel",
+    "name": "Tam Sinüs Akıllı İnverter 5K MPPT - 5000W 48V Parellenme Özellikli",
+    "description": "5000W 48V MPPT akıllı inverter. Paralel bağlantı özelliği ile genişletilebilir sistem.",
+    "shortDescription": "5000W 48V MPPT paralel inverter",
+    "price": 16500,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Güç": "5000W",
+      "Voltaj": "48V",
+      "Tip": "Akıllı İnverter",
+      "Şarj": "MPPT",
+      "Paralel": "Evet"
+    }
+  },
+  {
+    "id": "35",
+    "slug": "akilli-inverter-72k-mppt",
+    "name": "Tam Sinüs Akıllı İnverter 7.2K Multi Plus MPPT 7200W 48V",
+    "description": "7200W 48V Multi Plus MPPT akıllı inverter. Profesyonel sistemler için premium çözüm.",
+    "shortDescription": "7200W 48V Multi Plus MPPT inverter",
+    "price": 37500,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "7200W",
+      "Voltaj": "48V",
+      "Tip": "Multi Plus MPPT"
+    }
+  },
+  {
+    "id": "36",
+    "slug": "akilli-inverter-10k-trifaze",
+    "name": "Tam Sinüs Akıllı İnverter 10K MPPT 10.000W Trifaze",
+    "description": "10.000W trifaze MPPT akıllı inverter. Büyük ticari ve endüstriyel projeler için.",
+    "shortDescription": "10kW Trifaze MPPT inverter",
+    "price": 115000,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "10.000W",
+      "Faz": "Trifaze",
+      "Tip": "MPPT"
+    }
+  },
+  {
+    "id": "37",
+    "slug": "modifiye-inverter-600w-12v",
+    "name": "Modifiye Sinüs İnverter 600W 12V",
+    "description": "600W 12V modifiye sinüs inverter. Ekonomik çözüm, basit yükler için uygun.",
+    "shortDescription": "600W 12V modifiye sinüs inverter",
+    "price": 1250,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "600W",
+      "Voltaj": "12V",
+      "Tip": "Modifiye Sinüs"
+    }
+  },
+  {
+    "id": "38",
+    "slug": "modifiye-inverter-1200w-12v",
+    "name": "Modifiye Sinüs İnverter 1200W 12V",
+    "description": "1200W 12V modifiye sinüs inverter. Bütçe dostu seçenek.",
+    "shortDescription": "1200W 12V modifiye sinüs inverter",
+    "price": 2500,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "1200W",
+      "Voltaj": "12V",
+      "Tip": "Modifiye Sinüs"
+    }
+  },
+  {
+    "id": "39",
+    "slug": "modifiye-inverter-1200w-24v",
+    "name": "Modifiye Sinüs İnverter 1200W 24V",
+    "description": "1200W 24V modifiye sinüs inverter. 24V sistemler için ekonomik çözüm.",
+    "shortDescription": "1200W 24V modifiye sinüs inverter",
+    "price": 2500,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "1200W",
+      "Voltaj": "24V",
+      "Tip": "Modifiye Sinüs"
+    }
+  },
+  {
+    "id": "40",
+    "slug": "modifiye-inverter-2000w-12v",
+    "name": "Modifiye Sinüs İnverter 2000W 12V",
+    "description": "2000W 12V modifiye sinüs inverter. Yüksek güç, ekonomik fiyat.",
+    "shortDescription": "2000W 12V modifiye sinüs inverter",
+    "price": 4250,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "2000W",
+      "Voltaj": "12V",
+      "Tip": "Modifiye Sinüs"
+    }
+  },
+  {
+    "id": "41",
+    "slug": "modifiye-inverter-2000w-24v",
+    "name": "Modifiye Sinüs İnverter 2000W 24V",
+    "description": "2000W 24V modifiye sinüs inverter. 24V akü sistemleri için güçlü seçenek.",
+    "shortDescription": "2000W 24V modifiye sinüs inverter",
+    "price": 4250,
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800",
+    "images": ["https://images.unsplash.com/photo-1592833159155-c62df1b65634?w=800"],
+    "categoryId": "2",
+    "categorySlug": "inverterler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "2000W",
+      "Voltaj": "24V",
+      "Tip": "Modifiye Sinüs"
+    }
+  },
+  {
+    "id": "42",
+    "slug": "sarj-kontrol-40a",
+    "name": "Şarj Kontrol Cihazı MXS 40A - 12/24/48V - LCD Ekran Dijital",
+    "description": "40A PWM şarj kontrol cihazı. LCD ekran ile kolay izleme. 12V, 24V ve 48V sistemlerle uyumlu.",
+    "shortDescription": "40A PWM şarj kontrol cihazı",
+    "price": 1000,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
+    "categoryId": "7",
+    "categorySlug": "sarj-kontrol",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Akım": "40A",
+      "Voltaj": "12/24/48V",
+      "Tip": "PWM",
+      "Ekran": "LCD Dijital"
+    }
+  },
+  {
+    "id": "43",
+    "slug": "sarj-kontrol-50a",
+    "name": "Şarj Kontrol Cihazı MXS 50A - 12/24/48V - LCD Ekran Dijital",
+    "description": "50A PWM şarj kontrol cihazı. LCD ekran ile kolay izleme.",
+    "shortDescription": "50A PWM şarj kontrol cihazı",
+    "price": 1200,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
+    "categoryId": "7",
+    "categorySlug": "sarj-kontrol",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Akım": "50A",
+      "Voltaj": "12/24/48V",
+      "Tip": "PWM",
+      "Ekran": "LCD Dijital"
+    }
+  },
+  {
+    "id": "44",
+    "slug": "sarj-kontrol-60a",
+    "name": "Şarj Kontrol Cihazı MXS 60A - 12/24/48V - LCD Ekran Dijital",
+    "description": "60A PWM şarj kontrol cihazı. LCD ekran ile kolay izleme. Büyük sistemler için.",
+    "shortDescription": "60A PWM şarj kontrol cihazı",
+    "price": 1500,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
+    "categoryId": "7",
+    "categorySlug": "sarj-kontrol",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Akım": "60A",
+      "Voltaj": "12/24/48V",
+      "Tip": "PWM",
+      "Ekran": "LCD Dijital"
+    }
+  },
+  {
+    "id": "45",
+    "slug": "mppt-sarj-kontrol-30a",
+    "name": "MPPT Solar Şarj Kontrol Cihazı LCD 30A-100V 12/24",
+    "description": "30A MPPT şarj kontrol cihazı. 100V panel girişi, yüksek verimli güneş enerjisi dönüşümü.",
+    "shortDescription": "30A MPPT şarj kontrol cihazı",
+    "price": 2300,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
+    "categoryId": "7",
+    "categorySlug": "sarj-kontrol",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Akım": "30A",
+      "Panel Voltajı": "100V Max",
+      "Akü Voltajı": "12/24V",
+      "Tip": "MPPT"
+    }
+  },
+  {
+    "id": "46",
+    "slug": "mppt-sarj-kontrol-40a",
+    "name": "MPPT Solar Şarj Kontrol Cihazı LCD 40A-100V 12/24",
+    "description": "40A MPPT şarj kontrol cihazı. 100V panel girişi, orta ölçekli sistemler için.",
+    "shortDescription": "40A MPPT şarj kontrol cihazı",
+    "price": 2750,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
+    "categoryId": "7",
+    "categorySlug": "sarj-kontrol",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Akım": "40A",
+      "Panel Voltajı": "100V Max",
+      "Akü Voltajı": "12/24V",
+      "Tip": "MPPT"
+    }
+  },
+  {
+    "id": "47",
+    "slug": "mppt-sarj-kontrol-80a-must",
+    "name": "MPPT Şarj Kontrol Cihazı MUST 80A 12/24/48V",
+    "description": "80A MUST marka MPPT şarj kontrol cihazı. Büyük sistemler için profesyonel çözüm.",
+    "shortDescription": "80A MUST MPPT şarj kontrol cihazı",
+    "price": 6000,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
+    "categoryId": "7",
+    "categorySlug": "sarj-kontrol",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Akım": "80A",
+      "Voltaj": "12/24/48V",
+      "Tip": "MPPT",
+      "Marka": "MUST"
+    }
+  },
+  {
+    "id": "48",
+    "slug": "outdo-jel-aku-100ah",
+    "name": "Outdo Solar Jel Akü 100 Ah 12V",
+    "description": "Outdo marka 100Ah 12V solar jel akü. Derin deşarj döngülerine dayanıklı, bakım gerektirmez.",
+    "shortDescription": "100Ah Outdo solar jel akü",
+    "price": 8500,
     "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800"
-    ],
+    "images": ["https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800"],
+    "categoryId": "4",
+    "categorySlug": "akuler",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Kapasite": "100Ah",
+      "Voltaj": "12V",
+      "Tip": "Jel",
+      "Marka": "Outdo"
+    }
+  },
+  {
+    "id": "49",
+    "slug": "outdo-jel-aku-150ah",
+    "name": "Outdo Solar Jel Akü 150 Ah 12V",
+    "description": "Outdo marka 150Ah 12V solar jel akü. Orta ölçekli sistemler için ideal kapasite.",
+    "shortDescription": "150Ah Outdo solar jel akü",
+    "price": 11750,
+    "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800",
+    "images": ["https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800"],
+    "categoryId": "4",
+    "categorySlug": "akuler",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Kapasite": "150Ah",
+      "Voltaj": "12V",
+      "Tip": "Jel",
+      "Marka": "Outdo"
+    }
+  },
+  {
+    "id": "50",
+    "slug": "outdo-jel-aku-200ah",
+    "name": "Outdo Solar Jel Akü 200 Ah 12V",
+    "description": "Outdo marka 200Ah 12V solar jel akü. Büyük sistemler için yüksek kapasite.",
+    "shortDescription": "200Ah Outdo solar jel akü",
+    "price": 15000,
+    "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800",
+    "images": ["https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800"],
     "categoryId": "4",
     "categorySlug": "akuler",
     "featured": true,
@@ -260,103 +931,398 @@
       "Kapasite": "200Ah",
       "Voltaj": "12V",
       "Tip": "Jel",
-      "Döngü Ömrü": "1500 döngü",
-      "Ağırlık": "58 kg",
-      "Garanti": "3 Yıl"
+      "Marka": "Outdo"
     }
   },
   {
-    "id": "12",
-    "slug": "lityum-aku-5kwh",
-    "name": "Lityum Akü 48V 100Ah (5kWh)",
-    "description": "Yüksek performanslı lityum demir fosfat akü. Uzun ömür, hafif ve kompakt tasarım.",
-    "shortDescription": "5kWh LiFePO4 akü sistemi",
-    "price": 42000,
-    "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800"
-    ],
-    "categoryId": "4",
-    "categorySlug": "akuler",
-    "featured": true,
-    "inStock": true,
-    "specs": {
-      "Kapasite": "100Ah / 5kWh",
-      "Voltaj": "48V",
-      "Tip": "LiFePO4",
-      "Döngü Ömrü": "6000 döngü",
-      "Ağırlık": "52 kg",
-      "Garanti": "10 Yıl"
-    }
-  },
-  {
-    "id": "13",
-    "slug": "lityum-aku-10kwh",
-    "name": "Lityum Akü 48V 200Ah (10kWh)",
-    "description": "Büyük sistemler için yüksek kapasiteli lityum akü. Modüler tasarım ile genişletilebilir.",
-    "shortDescription": "10kWh modüler lityum akü",
-    "price": 78000,
-    "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800"
-    ],
-    "categoryId": "4",
-    "categorySlug": "akuler",
+    "id": "51",
+    "slug": "solar-kablo-4mm-kirmizi",
+    "name": "Solar Kablo 4mm Kırmızı 1 metre",
+    "description": "4mm² kesitinde kırmızı solar kablo. UV dayanımlı, çift izolasyonlu. Metre ile satılır.",
+    "shortDescription": "4mm kırmızı solar kablo (1m)",
+    "price": 30,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
+    "categoryId": "5",
+    "categorySlug": "aksesuarlar",
     "featured": false,
     "inStock": true,
     "specs": {
-      "Kapasite": "200Ah / 10kWh",
-      "Voltaj": "48V",
-      "Tip": "LiFePO4",
-      "Döngü Ömrü": "6000 döngü",
-      "Ağırlık": "98 kg",
-      "Garanti": "10 Yıl"
+      "Kesit": "4mm²",
+      "Renk": "Kırmızı",
+      "Uzunluk": "1 metre"
     }
   },
   {
-    "id": "14",
-    "slug": "solar-kablo-seti",
-    "name": "Solar Kablo Seti 6mm² (50m)",
-    "description": "UV dayanımlı, çift izolasyonlu solar kablo. Kırmızı ve siyah 25'er metre.",
-    "shortDescription": "50m profesyonel solar kablo",
-    "price": 2800,
+    "id": "52",
+    "slug": "solar-kablo-4mm-siyah",
+    "name": "Solar Kablo 4mm Siyah 1 metre",
+    "description": "4mm² kesitinde siyah solar kablo. UV dayanımlı, çift izolasyonlu. Metre ile satılır.",
+    "shortDescription": "4mm siyah solar kablo (1m)",
+    "price": 30,
     "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"
-    ],
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
+    "categoryId": "5",
+    "categorySlug": "aksesuarlar",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Kesit": "4mm²",
+      "Renk": "Siyah",
+      "Uzunluk": "1 metre"
+    }
+  },
+  {
+    "id": "53",
+    "slug": "solar-kablo-6mm-kirmizi",
+    "name": "Solar Kablo 6mm Kırmızı 1 metre",
+    "description": "6mm² kesitinde kırmızı solar kablo. Yüksek akım kapasitesi. Metre ile satılır.",
+    "shortDescription": "6mm kırmızı solar kablo (1m)",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
     "categoryId": "5",
     "categorySlug": "aksesuarlar",
     "featured": false,
     "inStock": true,
     "specs": {
       "Kesit": "6mm²",
-      "Uzunluk": "50m (25m + 25m)",
-      "İzolasyon": "Çift XLPE",
-      "UV Dayanım": "Var",
-      "Sıcaklık Aralığı": "-40°C ~ +90°C"
+      "Renk": "Kırmızı",
+      "Uzunluk": "1 metre"
     }
   },
   {
-    "id": "15",
-    "slug": "mc4-konnektor-set",
-    "name": "MC4 Konnektör Seti (20 Çift)",
-    "description": "IP67 koruma sınıfı, su geçirmez MC4 konnektörler. Profesyonel montaj için.",
-    "shortDescription": "20 çift MC4 konnektör",
-    "price": 850,
+    "id": "54",
+    "slug": "solar-kablo-6mm-siyah",
+    "name": "Solar Kablo 6mm Siyah 1 metre",
+    "description": "6mm² kesitinde siyah solar kablo. Yüksek akım kapasitesi. Metre ile satılır.",
+    "shortDescription": "6mm siyah solar kablo (1m)",
+    "price": 40,
     "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
-    "images": [
-      "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"
-    ],
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
     "categoryId": "5",
     "categorySlug": "aksesuarlar",
     "featured": false,
     "inStock": true,
     "specs": {
-      "Adet": "20 Çift (40 adet)",
-      "Koruma": "IP67",
-      "Akım": "30A",
-      "Gerilim": "1000V DC",
-      "Malzeme": "PPO + Bakır"
+      "Kesit": "6mm²",
+      "Renk": "Siyah",
+      "Uzunluk": "1 metre"
+    }
+  },
+  {
+    "id": "55",
+    "slug": "mc4-konnektor-tekli",
+    "name": "MC4 Konnektör - Tekli Bağlantı - 1 Dişi 1 Erkek",
+    "description": "MC4 tekli konnektör seti. 1 dişi ve 1 erkek konnektör içerir. IP67 su geçirmez.",
+    "shortDescription": "MC4 tekli konnektör (1 çift)",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
+    "categoryId": "5",
+    "categorySlug": "aksesuarlar",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Tip": "Tekli Bağlantı",
+      "İçerik": "1 Dişi + 1 Erkek"
+    }
+  },
+  {
+    "id": "56",
+    "slug": "mc4-brans-konnektor-2li",
+    "name": "MC4 Branş Konnektörü - 2'li bağlantı - 1 Dişi 1 Erkek",
+    "description": "MC4 2'li branş konnektör. 2 paneli paralel bağlamak için ideal.",
+    "shortDescription": "MC4 2'li branş konnektör",
+    "price": 150,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
+    "categoryId": "5",
+    "categorySlug": "aksesuarlar",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Tip": "2'li Branş",
+      "Kullanım": "Paralel Bağlantı"
+    }
+  },
+  {
+    "id": "57",
+    "slug": "mc4-brans-konnektor-3lu",
+    "name": "MC4 Branş Konnektörü - 3'lü bağlantı - 1 Dişi 1 Erkek",
+    "description": "MC4 3'lü branş konnektör. 3 paneli paralel bağlamak için ideal.",
+    "shortDescription": "MC4 3'lü branş konnektör",
+    "price": 200,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
+    "categoryId": "5",
+    "categorySlug": "aksesuarlar",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Tip": "3'lü Branş",
+      "Kullanım": "Paralel Bağlantı"
+    }
+  },
+  {
+    "id": "58",
+    "slug": "konnektor-pensi",
+    "name": "Konnektör Pensi - Basma, Sıkma, Soyma Seti",
+    "description": "MC4 konnektör montaj pensi. Basma, sıkma ve kablo soyma işlemleri için komple set.",
+    "shortDescription": "MC4 konnektör montaj pensi",
+    "price": 3000,
+    "image": "https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800",
+    "images": ["https://images.unsplash.com/photo-1597079910443-60c43fc4b9f6?w=800"],
+    "categoryId": "5",
+    "categorySlug": "aksesuarlar",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "İşlevler": "Basma, Sıkma, Soyma",
+      "Kullanım": "MC4 Konnektör Montajı"
+    }
+  },
+  {
+    "id": "59",
+    "slug": "ruzgar-turbini-500w",
+    "name": "Rüzgar Türbini 500W 12/24V + Şarj Kontrol Cihazı",
+    "description": "500W gücünde rüzgar türbini. 12V veya 24V sistem seçeneği. Şarj kontrol cihazı dahil.",
+    "shortDescription": "500W rüzgar türbini + kontrol",
+    "price": 9500,
+    "image": "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800",
+    "images": ["https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800"],
+    "categoryId": "8",
+    "categorySlug": "ruzgar-turbinleri",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Güç": "500W",
+      "Voltaj": "12/24V",
+      "Şarj Kontrol": "Dahil"
+    }
+  },
+  {
+    "id": "60",
+    "slug": "ruzgar-turbini-700w",
+    "name": "Rüzgar Türbini 700W 12/24/48V + Şarj Kontrol Cihazı",
+    "description": "700W gücünde rüzgar türbini. 12V, 24V veya 48V sistem seçeneği. Şarj kontrol cihazı dahil.",
+    "shortDescription": "700W rüzgar türbini + kontrol",
+    "price": 15000,
+    "image": "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800",
+    "images": ["https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800"],
+    "categoryId": "8",
+    "categorySlug": "ruzgar-turbinleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "700W",
+      "Voltaj": "12/24/48V",
+      "Şarj Kontrol": "Dahil"
+    }
+  },
+  {
+    "id": "61",
+    "slug": "ruzgar-turbini-1000w",
+    "name": "Rüzgar Türbini 1000W 24/48V + Şarj Kontrol Cihazı",
+    "description": "1000W gücünde rüzgar türbini. 24V veya 48V sistem seçeneği. Şarj kontrol cihazı dahil.",
+    "shortDescription": "1000W rüzgar türbini + kontrol",
+    "price": 24500,
+    "image": "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800",
+    "images": ["https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800"],
+    "categoryId": "8",
+    "categorySlug": "ruzgar-turbinleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Güç": "1000W",
+      "Voltaj": "24/48V",
+      "Şarj Kontrol": "Dahil"
+    }
+  },
+  {
+    "id": "62",
+    "slug": "ruzgar-turbini-2000w",
+    "name": "Rüzgar Türbini 2000W 48V Dump Load ve Dijital Şarj",
+    "description": "2000W gücünde profesyonel rüzgar türbini. 48V sistem. Dump Load ve dijital şarj kontrolü dahil.",
+    "shortDescription": "2000W rüzgar türbini + dijital şarj",
+    "price": 27500,
+    "image": "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800",
+    "images": ["https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800"],
+    "categoryId": "8",
+    "categorySlug": "ruzgar-turbinleri",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Güç": "2000W",
+      "Voltaj": "48V",
+      "Şarj Kontrol": "Dump Load + Dijital"
+    }
+  },
+  {
+    "id": "63",
+    "slug": "ruzgar-turbin-diregi",
+    "name": "Rüzgar Türbin Direği 6 metre",
+    "description": "6 metre yüksekliğinde galvanizli rüzgar türbini montaj direği. Dayanıklı ve uzun ömürlü.",
+    "shortDescription": "6m rüzgar türbin direği",
+    "price": 6000,
+    "image": "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800",
+    "images": ["https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800"],
+    "categoryId": "8",
+    "categorySlug": "ruzgar-turbinleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Yükseklik": "6 metre",
+      "Malzeme": "Galvanizli Çelik"
+    }
+  },
+  {
+    "id": "64",
+    "slug": "montaj-sistemi-2-panel",
+    "name": "2 Adet 275/330W Panel İçin Açı Ayarlı Montaj Sistemi",
+    "description": "2 adet 275W-330W panel için açı ayarlı montaj sistemi. Kolay kurulum, dayanıklı yapı.",
+    "shortDescription": "2 panel montaj sistemi",
+    "price": 3000,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
+    "categoryId": "9",
+    "categorySlug": "montaj-sistemleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Kapasite": "2 Panel",
+      "Panel Boyutu": "275-330W",
+      "Açı": "Ayarlanabilir"
+    }
+  },
+  {
+    "id": "65",
+    "slug": "montaj-sistemi-4-panel",
+    "name": "4 Adet 275/330W Panel İçin Açı Ayarlı Montaj Sistemi",
+    "description": "4 adet 275W-330W panel için açı ayarlı montaj sistemi.",
+    "shortDescription": "4 panel montaj sistemi",
+    "price": 5000,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
+    "categoryId": "9",
+    "categorySlug": "montaj-sistemleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Kapasite": "4 Panel",
+      "Panel Boyutu": "275-330W",
+      "Açı": "Ayarlanabilir"
+    }
+  },
+  {
+    "id": "66",
+    "slug": "montaj-sistemi-6-panel",
+    "name": "6 Adet 275/330W Panel İçin Açı Ayarlı Montaj Sistemi",
+    "description": "6 adet 275W-330W panel için açı ayarlı montaj sistemi.",
+    "shortDescription": "6 panel montaj sistemi",
+    "price": 7500,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
+    "categoryId": "9",
+    "categorySlug": "montaj-sistemleri",
+    "featured": true,
+    "inStock": true,
+    "specs": {
+      "Kapasite": "6 Panel",
+      "Panel Boyutu": "275-330W",
+      "Açı": "Ayarlanabilir"
+    }
+  },
+  {
+    "id": "67",
+    "slug": "sigma-profil-40x40",
+    "name": "Sigma Profil Ray 2,2 Metre 40x40mm (Alüminyum)",
+    "description": "2.2 metre uzunluğunda 40x40mm alüminyum sigma profil ray. Kiremit çatı uygulamaları için.",
+    "shortDescription": "40x40mm alüminyum profil (2.2m)",
+    "price": 600,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
+    "categoryId": "9",
+    "categorySlug": "montaj-sistemleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Boyut": "40x40mm",
+      "Uzunluk": "2.2 metre",
+      "Malzeme": "Alüminyum"
+    }
+  },
+  {
+    "id": "68",
+    "slug": "sigma-profil-80x55",
+    "name": "Sigma Profil Ray 2,2 Metre 80x55mm (Alüminyum)",
+    "description": "2.2 metre uzunluğunda 80x55mm alüminyum sigma profil ray. Tam boy profil, ağır yükler için.",
+    "shortDescription": "80x55mm alüminyum profil (2.2m)",
+    "price": 750,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
+    "categoryId": "9",
+    "categorySlug": "montaj-sistemleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Boyut": "80x55mm",
+      "Uzunluk": "2.2 metre",
+      "Malzeme": "Alüminyum"
+    }
+  },
+  {
+    "id": "69",
+    "slug": "panel-orta-tutucu",
+    "name": "Panel Orta Tutucu",
+    "description": "Güneş paneli orta tutucu. İki panel arasında kullanılır. Alüminyum yapı.",
+    "shortDescription": "Panel orta tutucu",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
+    "categoryId": "9",
+    "categorySlug": "montaj-sistemleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Tip": "Orta Tutucu",
+      "Malzeme": "Alüminyum"
+    }
+  },
+  {
+    "id": "70",
+    "slug": "panel-kenar-tutucu",
+    "name": "Panel Kenar Tutucu",
+    "description": "Güneş paneli kenar tutucu. Panel dizisi kenarlarında kullanılır. Alüminyum yapı.",
+    "shortDescription": "Panel kenar tutucu",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
+    "categoryId": "9",
+    "categorySlug": "montaj-sistemleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Tip": "Kenar Tutucu",
+      "Malzeme": "Alüminyum"
+    }
+  },
+  {
+    "id": "71",
+    "slug": "kiremit-cati-kancasi",
+    "name": "Çatı Kiremit Kancası (Galvaniz)",
+    "description": "Kiremit çatı montajı için galvanizli çelik kanca. Dayanıklı ve paslanmaz.",
+    "shortDescription": "Galvaniz kiremit kancası",
+    "price": 100,
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+    "images": ["https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"],
+    "categoryId": "9",
+    "categorySlug": "montaj-sistemleri",
+    "featured": false,
+    "inStock": true,
+    "specs": {
+      "Tip": "Kiremit Kancası",
+      "Malzeme": "Galvanizli Çelik"
     }
   }
 ]
